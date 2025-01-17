@@ -3,6 +3,17 @@
 ## Objectives
 ## Completing the lab
 ### Part 01 - Accessing AWS sandbox
-To start this lab, I had to create an AWS academy Canvas account, and accepted an invite to the provided courses. From here I went to the AWS Academy Cloud Foundations course, and opened up the sandbox. From the sandbox I ran the command `aws sts get-caller-identity` to get information about the IAM identity.
+To start this lab, I had to create an AWS academy Canvas account, and accepted an invite to the provided courses. From here I went to the AWS Academy Cloud Foundations course, and opened up the sandbox. From the sandbox I ran the command `aws sts get-caller-identity` to get information about the IAM identity. I took a screenshot of this for my first deliverable:
 
 ![{A2204E75-B755-477C-9C73-F6A48D4CAC20}](https://github.com/user-attachments/assets/f159e7dd-f406-48e8-b12b-78dc651e8df7)
+
+After this I clicked "Start Lab", and waited for it to finish creating the lab. After this I clicked the AWS from the top right, and took a screenshot of the AWS console for my second deliverable:
+
+![{3E4B7CB7-6AB1-4F2F-ACC1-2DDAE3B7069C}](https://github.com/user-attachments/assets/bceb6008-7630-4b4c-93fd-a5dbcfda4597)
+
+### Part 02 - Launching an EC2 instance
+
+After getting into the AWS console, I launched an instance of EC2 Amazon Linux with my name, ensured to make sure to use the default vockey for the keypair, and created new Security group that allows Inbound SSH from anywhere. I than launched an instance, and went to my instances and took a screenshot of it running for my third deliverable:
+
+![{9349794C-69ED-45B5-9403-504D7DA28FCF}](https://github.com/user-attachments/assets/21a48a65-0019-49da-882d-6c05e4502e35)
+ 
