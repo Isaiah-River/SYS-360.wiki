@@ -19,3 +19,4 @@ After getting into the AWS console, I launched an instance of EC2 Amazon Linux w
 
 After this I went to remote into my instance. To do this I went back to the Workbench sandbox console. Here I went to details, and then to "show" underneath AWS. I then downloaded my PEM key. I then launched an instance of PowerShell from the downloads, and ran the command `ssh -i "labsuser.pem" ec2-user@ec2-98-81-192-11.compute-1.amazonaws.com`, to SSH into the instance. I then took a screenshot of this for my fourth deliverable
  
+![{39B4CCF9-F3D6-4733-824A-4F7394121E36}](https://github.com/user-attachments/assets/c65ffdb1-f5b0-4fcd-b287-82a9a7e6b6b2)
