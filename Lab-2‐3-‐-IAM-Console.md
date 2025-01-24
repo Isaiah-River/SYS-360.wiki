@@ -45,6 +45,10 @@ For the remainder of the lab, I will use the following structure to add users to
 | user-2 | EC2-Support | Read-Only access to Amazon EC2            |
 | user-3 | EC2-Admin   | View, Start and Stop Amazon EC2 instances |
 
+To start, I will add user-1 to the S3-Support group. To do this I went to the S3-Support group summary, and then to the Users tab. Here I selected "Add user" and added user-1.
 
+![{D8CE9062-7C48-4279-A4F5-8F52C0DA444B}](https://github.com/user-attachments/assets/c0998175-b84d-41bf-b422-aef929a22b9f)
+
+I repeated this for EC2-Support for user-2, and EC2-Admin for user-3. 
 
 ## Deliverables
