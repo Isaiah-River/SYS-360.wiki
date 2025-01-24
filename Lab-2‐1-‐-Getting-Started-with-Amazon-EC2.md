@@ -25,8 +25,18 @@ I changed from the default security group, and saved my configuration, going bac
 
 ### Part 02 - Connecting to my instance
 
-Using my key, I ran the `ssh -i Lab2-1.pem ec2-user@http://ec2-54-235-23-21.compute-1.amazonaws.com` command from a command prompt within my downloads to remotely connect to my instance
+Using my key, I ran the `ssh -i Lab2-1.pem ec2-user@http://ec2-54-235-23-21.compute-1.amazonaws.com` command from a command prompt within my downloads to remotely connect to my instance. I took a screenshot of this for my second deliverable:
 
 ![{A74FA8A2-BC50-4F9A-93BF-210246750EC7}](https://github.com/user-attachments/assets/32cf941a-cf34-43a1-92e8-5f7a75b4f7ac)
+
+### Part 03 - Cleaning up my instance
+
+To finish this lab I simply went to my instances, and had to terminate my instance by right clicking my instance and selecting terminate instance:
+
+![{AC9D9BDD-5142-46DC-BD5F-007C09D467FB}](https://github.com/user-attachments/assets/61effc6f-ee5c-4581-8ba6-0888e333c2e6)
+
+After confirming, my instance began shutting down before terminating. I took a screenshot of this for my third deliverable:
+
+![{D75ED4B9-5D02-4A4E-B8D0-7DB793C9C648}](https://github.com/user-attachments/assets/7bb8fa16-b374-430f-a205-b274700faddc)
 
 ## Deliverables
