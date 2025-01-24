@@ -49,6 +49,16 @@ To start, I will add user-1 to the S3-Support group. To do this I went to the S3
 
 ![{D8CE9062-7C48-4279-A4F5-8F52C0DA444B}](https://github.com/user-attachments/assets/c0998175-b84d-41bf-b422-aef929a22b9f)
 
-I repeated this for EC2-Support for user-2, and EC2-Admin for user-3. 
+I repeated this for EC2-Support for user-2, and EC2-Admin for user-3. Each of the user groups now has one user:
+
+![{EE043ABB-0052-41E0-8674-5CA2E09BF153}](https://github.com/user-attachments/assets/5e1499e5-439c-4942-b5a0-1737f187ea6f)
+
+I then went to the dashboard, and copied the sign in for IAM users link. I then opened an incognito tab and signed into user-1. I then went into S3 > Buckets, and found that I was able to access the bucket there. I took a screenshot of this for my first deliverable:
+
+![{53147BC1-A941-4712-8223-2980BFF04B5A}](https://github.com/user-attachments/assets/d28b62e1-b5f4-40b1-bd39-14bb4a1b13c2)
+
+I then tried to access my EC2 instances, which showed I did not have permissions to view them:
+
+![{FF9C6D40-3005-417D-90F9-493706FB16D6}](https://github.com/user-attachments/assets/9d347dff-2f79-42fd-93ea-d5ecf6743016)
 
 ## Deliverables
