@@ -2,7 +2,7 @@
 ## Overview
 ## Objectives
 ## Completing the lab
-### Part 01 -
+### Part 01 - Creating an instance
 To start this lab I loaded up the AWS canvas module. From here, I loaded up the AWS Academy Learner Lab, and clicked start lab. I then waited for the terminal loaded. Once it did, I clicked the AWS icon to pull up the AWS console. Once in the dashboard I went to the EC2's and clicked "launch instance", I made sure that I was launching a Amazon Linux 2 Amazon Machine Image (AMI).
 
 ![{D5714078-D1A9-450B-9322-53A72D64406A}](https://github.com/user-attachments/assets/4b5d4b2a-7707-41e5-a729-d4a1de4284b7)
@@ -23,6 +23,10 @@ I changed from the default security group, and saved my configuration, going bac
 
 ![{4937F4D1-7986-4608-AA18-F4D36E28443B}](https://github.com/user-attachments/assets/5d34fdd0-0af4-46bf-a4c9-b26724aa513c)
 
+### Part 02 - Connecting to my instance
 
+Using my key, I ran the `ssh -i Lab2-1.pem ec2-user@http://ec2-54-235-23-21.compute-1.amazonaws.com` command from a command prompt within my downloads to remotely connect to my instance
+
+![{A74FA8A2-BC50-4F9A-93BF-210246750EC7}](https://github.com/user-attachments/assets/32cf941a-cf34-43a1-92e8-5f7a75b4f7ac)
 
 ## Deliverables
