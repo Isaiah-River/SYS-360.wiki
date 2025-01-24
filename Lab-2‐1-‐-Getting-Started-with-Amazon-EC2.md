@@ -35,8 +35,9 @@ To finish this lab I simply went to my instances, and had to terminate my instan
 
 ![{AC9D9BDD-5142-46DC-BD5F-007C09D467FB}](https://github.com/user-attachments/assets/61effc6f-ee5c-4581-8ba6-0888e333c2e6)
 
-After confirming, my instance began shutting down before terminating. I took a screenshot of this for my third deliverable:
+After confirming, my instance began shutting down before terminating. After it had finished terminating I took a screenshot of its status for my third deliverable:
 
-![{D75ED4B9-5D02-4A4E-B8D0-7DB793C9C648}](https://github.com/user-attachments/assets/7bb8fa16-b374-430f-a205-b274700faddc)
+![{44354907-889A-4B21-9AFB-01383D592D07}](https://github.com/user-attachments/assets/e2a97e74-5d2f-497b-889f-78b706877d93)
+
 
 ## Deliverables
