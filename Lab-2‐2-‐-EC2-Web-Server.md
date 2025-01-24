@@ -23,6 +23,10 @@ After this, I connected to the IP address provided and I was able to access my A
 
 ![{51D45C77-E05B-4E31-8EFD-A67026A156EF}](https://github.com/user-attachments/assets/e5743f23-e72b-48a8-bfd3-6a78eb5e85ce)
 
+I then went into my /var/www/html/ folder and created an index.html file with my name and the date on it. I took a screenshot of this for my second deliverable:
+
+![{0F0337BC-EEE4-4B1D-A8C8-0FDEEC1CF311}](https://github.com/user-attachments/assets/b527b533-c6da-4477-b59d-d552aa7deb65)
+
 
 
 
