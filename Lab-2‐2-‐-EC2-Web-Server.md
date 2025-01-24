@@ -15,11 +15,15 @@ Once I was remoted into my web server, I went to install Apache with the command
 
 ![{E9C43741-B8B9-4D44-9353-75B0261900D4}](https://github.com/user-attachments/assets/31de8173-392e-44e6-a5f2-e64f339e6746)
 
-After this I went back to my AWS dashboard. I selected my instance, and went to its security group. I selected edit inbound rules, and enabled HTTP services. I connected to the IP address provided and I was able to access my Apache home page
+After this I went back to my AWS dashboard. I selected my instance, and went to its security group. I selected edit inbound rules, and enabled HTTP services. 
+
+![{25732D7B-6789-4D19-B59B-FA3DE627122B}](https://github.com/user-attachments/assets/7c33298d-5df9-4612-9d08-9eed07a731c5)
+
+After this, I connected to the IP address provided and I was able to access my Apache home page. I took a screenshot of this for my first deliverable:
 
 ![{51D45C77-E05B-4E31-8EFD-A67026A156EF}](https://github.com/user-attachments/assets/e5743f23-e72b-48a8-bfd3-6a78eb5e85ce)
 
 
-![{25732D7B-6789-4D19-B59B-FA3DE627122B}](https://github.com/user-attachments/assets/7c33298d-5df9-4612-9d08-9eed07a731c5)
+
 
 ## Deliverables
