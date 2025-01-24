@@ -33,6 +33,8 @@ With my web server up, I went on to create a new user and adjusting my SSH perms
 
 ![{44AE0E0E-1A6C-4C2C-87B4-8DFFEFE2F8C1}](https://github.com/user-attachments/assets/40a13c13-d2b6-4fd1-a898-ec2a54eead22)
 
+I saved out of the file, and ran the command `sudo sytemctl restart sshd` to restart the SSH service. I then exited out of my account, and used the SSH to connect into my new account:
 
+![{1D026629-4969-4110-93C2-136D4B651E83}](https://github.com/user-attachments/assets/5e28c1da-d39d-44da-bfe4-7277b4208292)
 
 ## Deliverables
