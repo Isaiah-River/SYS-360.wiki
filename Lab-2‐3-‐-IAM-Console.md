@@ -35,7 +35,15 @@ Finally, I looked at the EC2-Admin user group policies. This one was a bit diffe
 
 ![{73F3ADF9-8E86-4198-A4D1-678E3591BCAB}](https://github.com/user-attachments/assets/c37a54a1-eb36-47b5-a643-c815b506c230)
 
-### Part 02 - 
+### Part 02 - Adding users to groups
+
+For the remainder of the lab, I will use the following structure to add users to groups:
+
+| User   | In Group    | Permissions                               |
+|--------|-------------|-------------------------------------------|
+| user-1 | S3-Support  | Read-Only access to Amazon S3             |
+| user-2 | EC2-Support | Read-Only access to Amazon EC2            |
+| user-3 | EC2-Admin   | View, Start and Stop Amazon EC2 instances |
 
 
 
