@@ -53,6 +53,9 @@ I repeated this for EC2-Support for user-2, and EC2-Admin for user-3. Each of th
 
 ![{EE043ABB-0052-41E0-8674-5CA2E09BF153}](https://github.com/user-attachments/assets/5e1499e5-439c-4942-b5a0-1737f187ea6f)
 
+
+### Part 03 - Testing user permissions
+
 I then went to the dashboard, and copied the sign in for IAM users link. I then opened an incognito tab and signed into user-1. I then went into S3 > Buckets, and found that I was able to access the bucket there. I took a screenshot of this for my first deliverable:
 
 ![{53147BC1-A941-4712-8223-2980BFF04B5A}](https://github.com/user-attachments/assets/d28b62e1-b5f4-40b1-bd39-14bb4a1b13c2)
@@ -60,5 +63,28 @@ I then went to the dashboard, and copied the sign in for IAM users link. I then 
 I then tried to access my EC2 instances, which showed I did not have permissions to view them:
 
 ![{FF9C6D40-3005-417D-90F9-493706FB16D6}](https://github.com/user-attachments/assets/9d347dff-2f79-42fd-93ea-d5ecf6743016)
+
+I then signed out, and logged into user-2, once again going to my EC2 instances. I took a screenshot of them for my second deliverable:
+
+![{FA31EA57-6DA9-4DB6-92E4-A6A7750228F9}](https://github.com/user-attachments/assets/7eb8986e-54c3-47fd-bccd-951d7ab05d28)
+
+I then tried to stop an instance, which failed as I do not have permissions to do so:
+
+![{E1D1EC3C-89B3-4D3D-A85C-6E3FCFB1E3EC}](https://github.com/user-attachments/assets/ca626e3c-e3df-42fc-ada6-244aff41ee08)
+
+I then checked if user-2 could access Amazon S3, which I did not have permissions to view:
+
+![{59D70F1C-2AEA-48DE-A233-BBA6AE0FB0F3}](https://github.com/user-attachments/assets/b23ce857-a053-4229-80e6-5e47748272a9)
+
+I then signed out and into user-3. Since this account has further permissions, I went into my EC2-instances, and stopped the LabHost instance. I took a screenshot of this stopped instance for my third deliverable:
+
+![{159DE507-4A77-41F9-B73E-0D8FD81D8607}](https://github.com/user-attachments/assets/08720bb4-3d02-4131-bc4f-b33b97a7bc8e)
+
+After this I submitted my lab, and clicked "end lab":
+
+![{BD5FF797-4FF1-43D3-9714-595BAF221CF4}](https://github.com/user-attachments/assets/17d969b5-07b3-4447-ac03-80fd74d6041a)
+
+
+
 
 ## Deliverables
