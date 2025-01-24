@@ -2,5 +2,24 @@
 ## Overview
 ## Objectives
 ## Completing the lab
-### Part 01 
+### Part 01 - Creating an instance and connecting to it 
+The first part of this lab was the steps seen from Lab 2-1, where I just set up an instance, once again selecting an AMI and creating a new key pair, and remoting into it:
+
+![{91A2D11B-189E-49DE-8C04-A0C0A701F113}](https://github.com/user-attachments/assets/cba76f47-2692-4505-ae0d-052282a737eb)
+
+![{8B69ED0C-9F35-4982-B1AB-310736760514}](https://github.com/user-attachments/assets/fdd3fd6e-0959-4297-a51f-7c740b4c900c)
+
+### Part 02 - Installing a web server
+
+Once I was remoted into my web server, I went to install Apache with the command `sudo yum install httpd`. After a brief install, I started the service and ensured it was running:
+
+![{E9C43741-B8B9-4D44-9353-75B0261900D4}](https://github.com/user-attachments/assets/31de8173-392e-44e6-a5f2-e64f339e6746)
+
+After this I went back to my AWS dashboard. I selected my instance, and went to its security group. I selected edit inbound rules, and enabled HTTP services. I connected to the IP address provided and I was able to access my Apache home page
+
+![{51D45C77-E05B-4E31-8EFD-A67026A156EF}](https://github.com/user-attachments/assets/e5743f23-e72b-48a8-bfd3-6a78eb5e85ce)
+
+
+![{25732D7B-6789-4D19-B59B-FA3DE627122B}](https://github.com/user-attachments/assets/7c33298d-5df9-4612-9d08-9eed07a731c5)
+
 ## Deliverables
