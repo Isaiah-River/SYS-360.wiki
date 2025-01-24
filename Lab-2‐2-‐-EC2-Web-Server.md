@@ -27,6 +27,11 @@ I then went into my /var/www/html/ folder and created an index.html file with my
 
 ![{0F0337BC-EEE4-4B1D-A8C8-0FDEEC1CF311}](https://github.com/user-attachments/assets/b527b533-c6da-4477-b59d-d552aa7deb65)
 
+### Creating a new user and allowing SSH into that account
+
+With my web server up, I went on to create a new user and adjusting my SSH perms to allow for remote connection into that account to do this, I first created a user by running the command `user add isaiah`, and then `sudo passwd isaiah` to set a password for my account. I then edited the SSH configs to allow for SSH into my account by running the command `sudo vi /etc/ssh/sshd_config` and changing the following line to "yes":
+
+![{44AE0E0E-1A6C-4C2C-87B4-8DFFEFE2F8C1}](https://github.com/user-attachments/assets/40a13c13-d2b6-4fd1-a898-ec2a54eead22)
 
 
 
