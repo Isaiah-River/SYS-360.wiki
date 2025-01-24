@@ -11,11 +11,7 @@ From underneath "Instance Type" I made sure I selected the t2.micro for my hardw
 
 ![{D6D8E354-6FD7-43EF-A0AF-E104002948A5}](https://github.com/user-attachments/assets/43922171-d96f-45f1-90c7-8bbac59f790c)
 
-For my key, I reused the same key I used from last lab:
-
-![{F7ED1D7B-B2D9-4DA5-A757-70B95DCF4D1D}](https://github.com/user-attachments/assets/a45981dd-8d0f-4e29-8458-bbc4ba92cbad)
-
-I left the rest of the settings on default and launched my instance. After the instance was up, I went to my running instances, and then clicked the instance ID to pull up the summary for the instance. Here I took a look at my security groups for the instance, and saw that the wizard created a default security group for me:
+For my key, I generated a new key .pem key. I left the rest of the settings on default and launched my instance. After the instance was up, I went to my running instances, and then clicked the instance ID to pull up the summary for the instance. Here I took a look at my security groups for the instance, and saw that the wizard created a default security group for me:
 
 ![{79A3AE8B-3309-40AE-AF15-2717913D5581}](https://github.com/user-attachments/assets/155fe30f-58d5-4d2b-90b0-87f2c8c17b57)
 
@@ -25,7 +21,8 @@ I changed this group to the one I created last class by going to Actions > Secur
 
 I changed from the default security group, and saved my configuration, going back to my instances. Here I took a screenshot of my instance running for my first deliverable:
 
-![{BF73023F-23C2-4109-B5D8-DD5EB9087655}](https://github.com/user-attachments/assets/bd3e38bb-084c-47ff-b26b-2738d283be7c)
+![{4937F4D1-7986-4608-AA18-F4D36E28443B}](https://github.com/user-attachments/assets/5d34fdd0-0af4-46bf-a4c9-b26724aa513c)
+
 
 
 ## Deliverables
