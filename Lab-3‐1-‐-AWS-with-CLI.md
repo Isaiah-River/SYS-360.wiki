@@ -39,5 +39,10 @@ I then navigated to the folder with my "iriver-cc" key. I then ran the following
 
 ![{E28DC6A6-E6DE-4BD1-8213-77962C51833C}](https://github.com/user-attachments/assets/20f748f1-54bf-4097-bff8-cbd173c79991)
 
+### Part 05 - Terminating my instance
+
+At this point just needed to terminate my instance. To do this I first went to the EC2 window in the AWS console. Here I saw my instance up and running. I then went back into my PowerShell console, and ran the command `aws ec2 terminate-instances --instance-ids i-028ac72961cfa8014` to terminate my instance. After waiting a minute, the instance finished shutting down and was terminated. I took a screenshot of this for my final deliverable:
+
+![{17C07610-BF7A-4680-818C-42B71CA200AA}](https://github.com/user-attachments/assets/498ba658-f327-4f28-83d2-62c66af04730)
 
 
