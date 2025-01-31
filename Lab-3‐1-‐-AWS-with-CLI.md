@@ -1,4 +1,8 @@
 ## Overview
+* Overview
+* Objectives
+* Completing the lab
+* Deliverables
 ## Objectives
 ## Completing the lab
 ### Part 01 - Installing AWS CLI
