@@ -32,3 +32,32 @@ aws ec2 describe-instances --query 'instance-id' --filters "Name=instance-state-
 # Only pull the public IP address of instances running Windows.
 aws ec2 describe-instances --query 'instance-id' --filters "Name=instance-state-name,Values=running" "Name=platform,Values=windows" --query 'Reservations[*].Instances[*].PublicIpAddress'
 ```
+
+
+I took a screenshot of these for my first three deliverables:
+
+![{F298401F-9780-43C3-8B56-127C6D7619EA}](https://github.com/user-attachments/assets/cb33824e-48b1-4ebf-a7ff-c92cb8b60458)
+
+### Part 03 - Use RDP to Connect to your Windows Instance
+
+Next up I went to use remote desktop protocol to remotely access my Windows instance. To do this I opened the Amazon EC2 console, then in the navigation pane, choose I chose "Instances". I selected my Windows instance, and then "Connect". Underneath the RDP tab, I ensured I was using the default Administrator account, and then I selected "Get Password". Here I uploaded my private key I downloaded from last lab:
+
+![{B8BDB341-2D9F-4DDC-BB7B-DB95A352701C}](https://github.com/user-attachments/assets/9d2fe254-d220-476c-9dd6-b344807750ac)
+
+I then chose "Decrypt password" which then provided a password for my account which I copied and saved, and I then downloaded the remote desktop profile. I then launched Remote Desktop Connection, and selected more options, and chose "Open" navigating to my RDP profile I just downloaded. This gave me an issue at first saying that it was not able to connect. After this I went to my security group and added RDP from anywhere to the inbound rules. This prompted me for my credentials, and I provided the password I created earlier. I took a screenshot of my remote connection in for my fourth deliverable:
+
+![{80824631-EEB9-409F-8949-CD5F1DAAC555}](https://github.com/user-attachments/assets/4a2efcec-be6c-4827-a786-2b77a759612b)
+
+### Part 04 - Terminating EC2 Instances
+
+For this last part I just had to terminate my EC2 instances. To do this I ran the following commands:
+
+```
+# Terminate instances
+aws ec2 terminate-instances --instance-ids i-07c43da8eea611352
+aws ec2 terminate-instances --instance-ids i-0b300a5cca8f7ffcd
+```
+
+I went back into my console and refreshed to see the instances shutting down. After these finished terminating, I took a screenshot for my final deliverable:
+
+![{06049223-00B3-4ACD-BA22-2B67E7937A5E}](https://github.com/user-attachments/assets/d0d30c6e-b90f-4d27-9c5c-6e2b5f3175f9)
