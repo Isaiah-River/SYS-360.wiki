@@ -28,8 +28,27 @@ After this I went to remote into my instance. To do this I went back to the Work
 ![{39B4CCF9-F3D6-4733-824A-4F7394121E36}](https://github.com/user-attachments/assets/c65ffdb1-f5b0-4fcd-b287-82a9a7e6b6b2)
 
 ## Deliverables
-My submission for this lab can be viewed here.
+My submission for this lab can be viewed [here](https://github.com/user-attachments/files/18620071/Lab.1-1.-.Accessing.the.AWS.Sandbox.in.Cloud.Foundations.Course.pdf).
+
 #### Deliverable-1: Screenshot of output from " aws sts get-caller-identity" from terminal
+
+> This screenshot shows me running the aws sts get-caller-identity command to display  information about the IAM identity.
+> 
+> ![{A2204E75-B755-477C-9C73-F6A48D4CAC20}](https://github.com/user-attachments/assets/f159e7dd-f406-48e8-b12b-78dc651e8df7)
+
 #### Deliverable-2: Screenshot of AWS Console from Sandbox
+> This screenshot shows me within the AWS console from Sandbox.
+> 
+> ![{3E4B7CB7-6AB1-4F2F-ACC1-2DDAE3B7069C}](https://github.com/user-attachments/assets/bceb6008-7630-4b4c-93fd-a5dbcfda4597)
+
 #### Deliverable-3: Screenshot of AWS console showing instance running
+
+> This screenshot shows my EC2 instance running after creating the instance.
+> 
+> ![{9349794C-69ED-45B5-9403-504D7DA28FCF}](https://github.com/user-attachments/assets/21a48a65-0019-49da-882d-6c05e4502e35)
+
 #### Deliverable-4: Screenshot of successful SSH access through PowerShell
+
+> This screenshot shows me successfully using my PEM key to remote into the EC2 instance.
+> 
+> ![{39B4CCF9-F3D6-4733-824A-4F7394121E36}](https://github.com/user-attachments/assets/c65ffdb1-f5b0-4fcd-b287-82a9a7e6b6b2)
