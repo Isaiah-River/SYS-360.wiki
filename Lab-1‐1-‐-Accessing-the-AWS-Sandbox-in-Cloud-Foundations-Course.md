@@ -6,7 +6,14 @@
     * [Part 02 - Launching an EC2 instance](https://github.com/Isaiah-River/SYS-360/wiki/Lab-1%E2%80%901-%E2%80%90-Accessing-the-AWS-Sandbox-in-Cloud-Foundations-Course#part-02---launching-an-ec2-instance)
 * [Deliverables](https://github.com/Isaiah-River/SYS-360/wiki/Lab-1%E2%80%901-%E2%80%90-Accessing-the-AWS-Sandbox-in-Cloud-Foundations-Course#deliverables)
 ## Overview
+In this lab, we began by setting up our AWS Academy accounts, and familiarizing ourselves with the environment by using the terminal and console, and creating and remoting into an EC2 instance.
 ## Objectives
+* Configure your account on the AWS Canvas site
+* Use the AWS Academy Terminal
+* Use the AWS Academy Console
+* Launch an EC2 Instance
+* Use SSH to access EC2 Instance
+
 ## Completing the lab
 ### Part 01 - Accessing AWS sandbox
 To start this lab, I had to create an AWS academy Canvas account, and accepted an invite to the provided courses. From here I went to the AWS Academy Cloud Foundations course, and opened up the sandbox. From the sandbox I ran the command `aws sts get-caller-identity` to get information about the IAM identity. I took a screenshot of this for my first deliverable:
