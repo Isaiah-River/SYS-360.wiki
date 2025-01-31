@@ -9,7 +9,12 @@
     * [Part 05 - Terminating my instance](#part-05---terminating-my-instance)
 * [Deliverables](#deliverables)
 ## Overview
+In this ![image](https://github.com/user-attachments/assets/de2f9a2f-e0ca-4148-90e0-8e65332b67f9), I worked with AWS CLI to do some very basic tasks, such as launching and terminating instances, and pulling information on running instances.
 ## Objectives
+* Install and configure the AWS CLI tools
+* Launch an AWS EC2 Instance from the CLI
+* Connect to instance
+* Terminate instance
 ## Completing the lab
 ### Part 01 - Installing AWS CLI
 To start this lab I had to install AWS CLI. To do this, I booted up PowerShell and ran the command `msiexec.exe /i https://awscli.amazonaws.com/AWSCLIV2.msi` to install the AWS MSI package. I then went through the installer, and rebooted PowerShell. I then ran the command `aws --version` to ensure that the installation was successful. I took a screenshot of this for my first deliverable:
