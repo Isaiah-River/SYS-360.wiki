@@ -56,6 +56,7 @@ At this point just needed to terminate my instance. To do this I first went to t
 ![{17C07610-BF7A-4680-818C-42B71CA200AA}](https://github.com/user-attachments/assets/498ba658-f327-4f28-83d2-62c66af04730)
 
 ## Deliverables
+My submission for this lab can be viewed [here](https://github.com/user-attachments/files/18622258/Lab.3-1_.AWS.with.CLI.pdf). 
 
 #### Deliverable 01 - Submit screenshot of aws --version output
 > This screenshot shows my running the aws --version command after installing AWS CLI.
