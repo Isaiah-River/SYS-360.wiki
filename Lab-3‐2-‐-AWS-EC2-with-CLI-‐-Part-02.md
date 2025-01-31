@@ -2,6 +2,10 @@
 * [Overview](#overview)
 * [Objectives](#objectives)
 * [Completing the lab](#completing-the-lab)
+    * [Part 01 - Launch Instances from CLI]()
+    * [Part 02 - Query specific information on Instances from CLI]()
+    * [Part 03 - Use RDP to Connect to your Windows Instance]()
+    * [Part 04 - Terminating EC2 Instances]()
 * [Deliverables](#deliverables)
 ## Overview
 ## Objectives
