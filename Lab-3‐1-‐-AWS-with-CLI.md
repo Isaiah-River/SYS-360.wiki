@@ -1,8 +1,14 @@
-## Overview
+# Navigation
 * [Overview](#overview)
 * [Objectives](#objectives)
 * [Completing the lab](#completing-the-lab)
+    * Part 01 - Installing AWS CLI
+    * Part 02 - Configure AWS CLI
+    * Part 03 - Launch an AWS Instance
+    * Part 04 - Connect to the Instance
+    * Part 05 - Terminating my instance
 * [Deliverables](#deliverables)
+## Overview
 ## Objectives
 ## Completing the lab
 ### Part 01 - Installing AWS CLI
