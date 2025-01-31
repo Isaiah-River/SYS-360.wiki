@@ -72,4 +72,26 @@ I went back into my console and refreshed to see the instances shutting down. Af
 
 ## Deliverables
 
-####
+#### Deliverable 01 - Use the describe-instances command to just output the instance-ids of running instances
+> This screenshot shows me running the aws ec2 describe-instances command but I am just filtering for the instance IDs of running instances.
+> 
+> ![image](https://github.com/user-attachments/assets/4204a875-a014-4838-a157-2261d8afb9b0)
+
+#### Deliverable 02 - Use the describe-instances command to just output the instance-ids and public IP address of running instances
+> This screenshot shows me running the aws ec2 describe-instances command but I am just filtering for the public IPs of running instances.
+>
+> ![image](https://github.com/user-attachments/assets/bb35c8bd-cbb1-46e8-849f-c100936c3038)
+
+#### Deliverable 03 - Use the describe-instances command to just output the instance-ids and public IP address of only Windows running instances
+> This screenshot shows me running the aws ec2 describe-instances command but I am just filtering for the public IPs of running Windows instances.
+>
+> ![image](https://github.com/user-attachments/assets/4bb14a20-51f3-4aca-88f2-df07395e733b)
+
+#### Deliverable 04 - Screenshot of successful connection to instance via RDP
+> This screenshot shows my successful remote desktop into my WIndows instance.
+>
+>
+#### Deliverable 05 - Screenshot showing that the instances are terminated
+> This screenshot shows my two instances terminating after running the aws ec2 terminate-instances commands on their instance IDs.
+> 
+>
