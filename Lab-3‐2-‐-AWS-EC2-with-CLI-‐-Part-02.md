@@ -8,7 +8,11 @@
     * [Part 04 - Terminating EC2 Instances](#part-04---terminating-ec2-instances)
 * [Deliverables](#deliverables)
 ## Overview
+In this [lab](https://github.com/user-attachments/assets/e3017e52-ebc3-464d-a71b-446ea7935a32), I got more experience working with AWS CLI, this lab focusing on filtering for specific information from the describe-instances command. I also worked to set up a remote desktop connection into my Windows VM.
+
 ## Objectives
+* Filtering and querying with the describe-instances command
+* Setting up a remote desktop connection into an EC2 instance
 ## Completing the lab
 ### Part 01 - Launch Instances from CLI
 
