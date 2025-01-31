@@ -9,7 +9,7 @@
     * [Part 05 - Terminating my instance](#part-05---terminating-my-instance)
 * [Deliverables](#deliverables)
 ## Overview
-In this ![image](https://github.com/user-attachments/assets/de2f9a2f-e0ca-4148-90e0-8e65332b67f9), I worked with AWS CLI to do some very basic tasks, such as launching and terminating instances, and pulling information on running instances.
+In this [lab](https://github.com/user-attachments/assets/de2f9a2f-e0ca-4148-90e0-8e65332b67f9), I worked with AWS CLI to do some very basic tasks, such as launching and terminating instances, and pulling information on running instances.
 ## Objectives
 * Install and configure the AWS CLI tools
 * Launch an AWS EC2 Instance from the CLI
