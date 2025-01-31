@@ -70,7 +70,10 @@ At this point just needed to terminate my instance. To do this I first went to t
 #### Deliverable 03 - Submit screenshot of running the "date" and "uname -a" commands on your instance
 > This screenshot shows me running the date and uname -a commands after remoting into my Ubuntu instance
 > 
-> ![image](https://github.com/user-attachments/assets/6d479f47-574a-4406-bb67-02e7111d6236)
+> ![image](https://github.com/user-attachments/assets/6b6a270a-29bc-4d90-a5c7-d8b225e42335)
+
 
 #### Deliverable 04 - Submit a screenshot from the AWS EC2 Console showing the terminated instance
-> 
+> This screenshot shows my terminated instance after running the aws ec2 terminate-instances --instance-ids i-028ac72961cfa8014 command.
+>
+> ![image](https://github.com/user-attachments/assets/ddc98c1e-992f-4b26-a8c6-3172d681d971)
