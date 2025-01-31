@@ -26,12 +26,18 @@ At this point I needed information about the access keys. I started by going int
 
 With all the information I needed, I then ran the command `aws ec2 run-instances --image-id ami-04b4f1a9cf54c11d0 --count 1 --instance-type t2.micro --key-name iriver-cc --security-groups IRiver-DefaultCC --region us-east-1` to create an instance using my information. This output some XML-like output information, which I ensured to screenshot the instance ID and launch time for my second deliverable:
 
-![{83CB2916-98D4-425E-AE16-B7A75700D0D8}](https://github.com/user-attachments/assets/ce172fc8-363d-4581-883c-4313a0b106a4)
+![{29090928-24F2-439D-B5E3-71A35CA2C865}](https://github.com/user-attachments/assets/2b70bc77-2b27-4bc1-8174-4954a903e702)
 
 ### Part 04 - Connect to the Instance
 
-With my instance up and running I went to connect to it. To do this I first went to my console and ran the command `aws ec2 describe-instances` to list information on my running ec2 instances. Here I took note of the public IP address of `184.73.130.154` and the public DNS name of `ec2-184-73-130-154.compute-1.amazonaws.com`:
+With my instance up and running I went to connect to it. To do this I first went to my console and ran the command `aws ec2 describe-instances` to list information on my running ec2 instances. Here I took note of the public IP address of `54.167.204.13"` and the public DNS name of `ec2-54-167-204-13.compute-1.amazonaws.com`:
 
-![{A7D631A5-8C71-4553-B582-DC00A96B466D}](https://github.com/user-attachments/assets/d5a46420-cc06-45b7-b887-613b9efc68e8)
+![{3BEAA4DE-B117-4439-8A14-622440B8FE31}](https://github.com/user-attachments/assets/091d3c6d-1a4d-4548-81b5-0645107bee9c)
 
-I then navigated to the folder with my "iriver-cc" key. I then ran the following command to SSH into my instance with the command `ssh -i iriver-cc.pem ubuntu@ec2-184-73-130-154.compute-1.amazonaws.com`.
+
+I then navigated to the folder with my "iriver-cc" key. I then ran the following command to SSH into my instance with the command `ssh -i iriver-cc.pem ubuntu@ec2-54-167-204-13.compute-1.amazonaws.com`. After remoting in, I ran the command `date`, and the command `uname -a` to show the date and information about the VM and took a screenshot for my third deliverable:
+
+![{E28DC6A6-E6DE-4BD1-8213-77962C51833C}](https://github.com/user-attachments/assets/20f748f1-54bf-4097-bff8-cbd173c79991)
+
+
+
