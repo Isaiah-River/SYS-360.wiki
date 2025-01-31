@@ -1,7 +1,7 @@
 # Navigation
-* Overview
-* Objectives
-* Completing the lab
+* [Overview](#overview)
+* [Objectives](https://github.com/Isaiah-River/SYS-360/wiki/Lab-1%E2%80%902-%E2%80%90-AWS-Learner%E2%80%90Lab-Set%E2%80%90Up#objectives)
+* [Completing the lab](https://github.com/Isaiah-River/SYS-360/wiki/Lab-1%E2%80%902-%E2%80%90-AWS-Learner%E2%80%90Lab-Set%E2%80%90Up#completing-the-lab)
     * Part 01 - Creating a key pair
     * Part 02 - Creating a security group
 * Deliverables
