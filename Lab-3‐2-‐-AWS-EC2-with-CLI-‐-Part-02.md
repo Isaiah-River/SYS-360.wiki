@@ -69,3 +69,7 @@ aws ec2 terminate-instances --instance-ids i-0b300a5cca8f7ffcd
 I went back into my console and refreshed to see the instances shutting down. After these finished terminating, I took a screenshot for my final deliverable:
 
 ![{06049223-00B3-4ACD-BA22-2B67E7937A5E}](https://github.com/user-attachments/assets/d0d30c6e-b90f-4d27-9c5c-6e2b5f3175f9)
+
+## Deliverables
+
+####
