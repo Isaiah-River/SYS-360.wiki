@@ -55,4 +55,9 @@ At this point just needed to terminate my instance. To do this I first went to t
 
 ![{17C07610-BF7A-4680-818C-42B71CA200AA}](https://github.com/user-attachments/assets/498ba658-f327-4f28-83d2-62c66af04730)
 
+## Deliverables
 
+#### Deliverable 01 - Submit screenshot of aws --version output
+#### Deliverable 02 - Submit Screenshot showing that the Instance was started (Instance ID and Launch Time included)
+#### Deliverable 03 - Submit screenshot of running the "date" and "uname -a" commands on your instance
+#### Deliverable 04 - Submit a screenshot from the AWS EC2 Console showing the terminated instance
