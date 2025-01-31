@@ -2,11 +2,11 @@
 * [Overview](#overview)
 * [Objectives](#objectives)
 * [Completing the lab](#completing-the-lab)
-    * Part 01 - Installing AWS CLI
-    * Part 02 - Configure AWS CLI
-    * Part 03 - Launch an AWS Instance
-    * Part 04 - Connect to the Instance
-    * Part 05 - Terminating my instance
+    * [Part 01 - Installing AWS CLI](#part-01---installing-aws-cli)
+    * [Part 02 - Configure AWS CLI](#part-02---configure-aws-cli)
+    * [Part 03 - Launch an AWS Instance](#part-03---launch-an-aws-instance)
+    * [Part 04 - Connect to the Instance](#part-04---connect-to-the-instance)
+    * [Part 05 - Terminating my instance](#part-05---terminating-my-instance)
 * [Deliverables](#deliverables)
 ## Overview
 ## Objectives
