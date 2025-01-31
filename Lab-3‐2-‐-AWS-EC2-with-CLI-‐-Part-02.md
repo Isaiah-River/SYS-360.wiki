@@ -19,3 +19,16 @@ aws ec2 describe-instances
 ```
 
 ### Part 02 - Query specific information on Instances from CLI
+
+In this next part we worked with some options for the `aws ec2 describe-instances` command to start to familiarize ourselves with parsing for various information. To do this I ran the following commands:
+
+```
+# Pull only the instance ID of running instances
+aws ec2 describe-instances --query 'instance-id' --filters "Name=instance-state-name,Values=running" --query 'Reservations[*].Instances[*].InstanceId'
+
+# Only pull the Public IP address of running instances
+aws ec2 describe-instances --query 'instance-id' --filters "Name=instance-state-name,Values=running" --query 'Reservations[*].Instances[*].PublicIpAddress'
+
+# Only pull the public IP address of instances running Windows.
+aws ec2 describe-instances --query 'instance-id' --filters "Name=instance-state-name,Values=running" "Name=platform,Values=windows" --query 'Reservations[*].Instances[*].PublicIpAddress'
+```
