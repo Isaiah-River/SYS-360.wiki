@@ -1,4 +1,10 @@
 # Navigation
+* Overview
+* Objectives
+* Completing the lab
+    * Part 01 - Creating a key pair
+    * Part 02 - Creating a security group
+* Deliverables
 ## Overview
 ## Objectives
 ## Completing the lab
@@ -15,4 +21,7 @@ I then hit "create security group" and took a screenshot for my second deliverab
 
 ![{A3319653-3FB9-4779-A5C1-92F2A5FE296A}](https://github.com/user-attachments/assets/2310cb0c-41ca-432e-9b09-e87ff86ac71a)
 
+## Deliverables
+#### 
+#### 
 
