@@ -58,6 +58,19 @@ At this point just needed to terminate my instance. To do this I first went to t
 ## Deliverables
 
 #### Deliverable 01 - Submit screenshot of aws --version output
+> This screenshot shows my running the aws --version command after installing AWS CLI.
+> 
+> ![image](https://github.com/user-attachments/assets/395be14b-63db-4fca-a308-09066d1ef711)
+
 #### Deliverable 02 - Submit Screenshot showing that the Instance was started (Instance ID and Launch Time included)
+> This screenshot shows my instance ID and launch time after creating it through CLI.
+>
+> ![image](https://github.com/user-attachments/assets/b71fca5b-560a-43ed-8527-061d0d94c24e)
+
 #### Deliverable 03 - Submit screenshot of running the "date" and "uname -a" commands on your instance
+> This screenshot shows me running the date and uname -a commands after remoting into my Ubuntu instance
+> 
+> ![image](https://github.com/user-attachments/assets/6d479f47-574a-4406-bb67-02e7111d6236)
+
 #### Deliverable 04 - Submit a screenshot from the AWS EC2 Console showing the terminated instance
+> 
