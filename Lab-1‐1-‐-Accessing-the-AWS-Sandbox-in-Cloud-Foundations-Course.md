@@ -1,9 +1,9 @@
 # Navigation
-* Overview
-* Objectives
-* Completing the lab
-    * Part 01 - Accessing AWS sandbox
-    * Part 02 - Launching an EC2 instance
+* [Overview](https://github.com/Isaiah-River/SYS-360/wiki/Lab-1%E2%80%901-%E2%80%90-Accessing-the-AWS-Sandbox-in-Cloud-Foundations-Course#overview)
+* [Objectives](https://github.com/Isaiah-River/SYS-360/wiki/Lab-1%E2%80%901-%E2%80%90-Accessing-the-AWS-Sandbox-in-Cloud-Foundations-Course#objectives)
+* [Completing the lab](https://github.com/Isaiah-River/SYS-360/wiki/Lab-1%E2%80%901-%E2%80%90-Accessing-the-AWS-Sandbox-in-Cloud-Foundations-Course#completing-the-lab)
+    * [Part 01 - Accessing AWS sandbox](https://github.com/Isaiah-River/SYS-360/wiki/Lab-1%E2%80%901-%E2%80%90-Accessing-the-AWS-Sandbox-in-Cloud-Foundations-Course#part-01---accessing-aws-sandbox)
+    * [Part 02 - Launching an EC2 instance](https://github.com/Isaiah-River/SYS-360/wiki/Lab-1%E2%80%901-%E2%80%90-Accessing-the-AWS-Sandbox-in-Cloud-Foundations-Course#part-02---launching-an-ec2-instance)
 * Deliverables
 ## Overview
 ## Objectives
@@ -27,4 +27,4 @@ After this I went to remote into my instance. To do this I went back to the Work
  
 ![{39B4CCF9-F3D6-4733-824A-4F7394121E36}](https://github.com/user-attachments/assets/c65ffdb1-f5b0-4fcd-b287-82a9a7e6b6b2)
 
-## Deliverables
+## [Deliverables](https://github.com/Isaiah-River/SYS-360/wiki/Lab-1%E2%80%901-%E2%80%90-Accessing-the-AWS-Sandbox-in-Cloud-Foundations-Course#deliverables)
