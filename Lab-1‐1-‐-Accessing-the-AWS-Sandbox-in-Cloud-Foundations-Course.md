@@ -1,4 +1,9 @@
 # Navigation
+* Overview
+* Objectives
+* Completing the lab
+    * 
+    * 
 ## Overview
 ## Objectives
 ## Completing the lab
