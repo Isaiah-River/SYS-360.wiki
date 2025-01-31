@@ -72,6 +72,8 @@ I went back into my console and refreshed to see the instances shutting down. Af
 
 ## Deliverables
 
+My submission for this lab can be viewed [here](https://github.com/user-attachments/files/18622321/Lab.3-2_.AWS.with.CLI.Part.02.pdf).
+
 #### Deliverable 01 - Use the describe-instances command to just output the instance-ids of running instances
 > This screenshot shows me running the aws ec2 describe-instances command but I am just filtering for the instance IDs of running instances.
 > 
@@ -90,8 +92,9 @@ I went back into my console and refreshed to see the instances shutting down. Af
 #### Deliverable 04 - Screenshot of successful connection to instance via RDP
 > This screenshot shows my successful remote desktop into my WIndows instance.
 >
->
+> ![image](https://github.com/user-attachments/assets/f09cfeca-705c-4eee-ac3d-0228dc518675)
+
 #### Deliverable 05 - Screenshot showing that the instances are terminated
 > This screenshot shows my two instances terminating after running the aws ec2 terminate-instances commands on their instance IDs.
 > 
->
+> ![image](https://github.com/user-attachments/assets/7b8063e3-4d0b-4fd0-b959-7f0a9c9543b2)
