@@ -4,7 +4,7 @@
 * [Completing the lab](#completing-the-lab)
     * Part 01 - Creating a key pair
     * Part 02 - Creating a security group
-* Deliverables(#deliverables)
+* [Deliverables](#deliverables)
 ## Overview
 ## Objectives
 ## Completing the lab
