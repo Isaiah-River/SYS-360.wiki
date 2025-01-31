@@ -28,3 +28,8 @@ After this I went to remote into my instance. To do this I went back to the Work
 ![{39B4CCF9-F3D6-4733-824A-4F7394121E36}](https://github.com/user-attachments/assets/c65ffdb1-f5b0-4fcd-b287-82a9a7e6b6b2)
 
 ## Deliverables
+My submission for this lab can be viewed here.
+#### Deliverable-1: Screenshot of output from " aws sts get-caller-identity" from terminal
+#### Deliverable-2: Screenshot of AWS Console from Sandbox
+#### Deliverable-3: Screenshot of AWS console showing instance running
+#### Deliverable-4: Screenshot of successful SSH access through PowerShell
