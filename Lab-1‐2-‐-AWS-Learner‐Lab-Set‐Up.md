@@ -3,7 +3,7 @@
 * [Objectives](#objectives)
 * [Completing the lab](#completing-the-lab)
     * [Part 01 - Creating a key pair](#part-01---creating-a-key-pair)
-    * [Part 02 - Creating a security group](#part-02)
+    * [Part 02 - Creating a security group](#part-02---creating-a-security-group)
 * [Deliverables](#deliverables)
 ## Overview
 ## Objectives
