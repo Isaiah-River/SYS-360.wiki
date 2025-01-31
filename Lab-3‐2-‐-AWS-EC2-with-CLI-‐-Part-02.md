@@ -2,10 +2,10 @@
 * [Overview](#overview)
 * [Objectives](#objectives)
 * [Completing the lab](#completing-the-lab)
-    * [Part 01 - Launch Instances from CLI]()
-    * [Part 02 - Query specific information on Instances from CLI]()
-    * [Part 03 - Use RDP to Connect to your Windows Instance]()
-    * [Part 04 - Terminating EC2 Instances]()
+    * [Part 01 - Launch Instances from CLI](#part-01---launch-instances-from-cli)
+    * [Part 02 - Query specific information on Instances from CLI](#part-02---query-specific-information-on-instances-from-cli)
+    * [Part 03 - Use RDP to Connect to your Windows Instance](#part-03---use-rdp-to-connect-to-your-windows-instance)
+    * [Part 04 - Terminating EC2 Instances](#part-04---terminating-ec2-instances)
 * [Deliverables](#deliverables)
 ## Overview
 ## Objectives
