@@ -20,7 +20,7 @@ I then went back to the main AWS console screen. I then opened up "Key Managemen
 
 ### Part 03 - Use native S3 SSE  (S3 Master Key) to protect a file in S3 Bucket
 
-With my key created, I went back to the S3 window, and uploaded a new file. I expanded properties, taking note of the various storage class options:
+With my key created, I went back to the S3 window and uploaded a new file. I expanded properties, taking note of the various storage class options:
 
 ![image](https://github.com/user-attachments/assets/8ebea13a-9889-4547-abc2-faf4092e4615)
 
@@ -28,10 +28,16 @@ After this I went under "Server-side encryption", and ensured to select "Specify
 
 ![image](https://github.com/user-attachments/assets/e6fbe0cd-109d-4538-bf59-dd02530ab15a)
 
-After uploading the file, I went to it's properties and took a screenshot for my third deliverable:
+After uploading the file, I went to its properties and took a screenshot for my third deliverable:
 
 ![image](https://github.com/user-attachments/assets/781b38d3-583a-401b-8092-9f46b558fbab)
 
 ### Part 04 - Use native AWS KMS SSE  (KMS Master Key) to protect a file in S3 Bucket
 
-For this next part, I went back to uploading another file,
+For this next part, I went back to upload another file, this time selecting "Server-side encryption with AWS Key Management Service keys (SSE-KMS)" from underneath the encryption type. I then selected to use one of my existing keys, selecting the one I created earlier.
+
+![image](https://github.com/user-attachments/assets/c74402e2-f6e0-4b2e-8ef9-d36fb02e52b3)
+
+After uploading this file, I took a screenshot of it's properties for my final deliverable:
+
+![image](https://github.com/user-attachments/assets/f5e68a4f-395c-45e7-80a3-5fc72e123595)
