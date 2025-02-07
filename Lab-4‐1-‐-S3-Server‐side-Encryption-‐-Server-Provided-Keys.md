@@ -14,4 +14,6 @@ To start this lab, I first launched the AWS console and navigated to "Services" 
 
 ### Part 02 - Create a Customer Managed Key in KMS
 
-I then went back to the main AWS console screen. I then opened up "Key Management Service", and selected "Create a key". I made sure to create a symmetrical key using the default settings. I then gave the key an alias of "isaiah-kms-key". I clicked next, and underneath the "Define key administrative permissions" screen I selected the "vocareum", "voclabs", and "vocareum-eventbridge" options. I once again selected these for the "Define key usage permissions" screen.
+I then went back to the main AWS console screen. I then opened up "Key Management Service", and selected "Create a key". I made sure to create a symmetrical key using the default settings. I then gave the key an alias of "isaiah-kms-key". I clicked next, and underneath the "Define key administrative permissions" screen I selected the "vocareum", "voclabs", and "vocareum-eventbridge" options. I once again selected these for the "Define key usage permissions" screen. I continued to the end and clicked "Finish" to create my key. I then took a screenshot of my key for my second deliverable:
+
+![image](https://github.com/user-attachments/assets/12b070ff-62a4-4c88-a0f7-081429a6acad)
