@@ -17,3 +17,21 @@ To start this lab, I first launched the AWS console and navigated to "Services" 
 I then went back to the main AWS console screen. I then opened up "Key Management Service", and selected "Create a key". I made sure to create a symmetrical key using the default settings. I then gave the key an alias of "isaiah-kms-key". I clicked next, and underneath the "Define key administrative permissions" screen I selected the "vocareum", "voclabs", and "vocareum-eventbridge" options. I once again selected these for the "Define key usage permissions" screen. I continued to the end and clicked "Finish" to create my key. I then took a screenshot of my key for my second deliverable:
 
 ![image](https://github.com/user-attachments/assets/12b070ff-62a4-4c88-a0f7-081429a6acad)
+
+### Part 03 - Use native S3 SSE  (S3 Master Key) to protect a file in S3 Bucket
+
+With my key created, I went back to the S3 window, and uploaded a new file. I expanded properties, taking note of the various storage class options:
+
+![image](https://github.com/user-attachments/assets/8ebea13a-9889-4547-abc2-faf4092e4615)
+
+After this I went under "Server-side encryption", and ensured to select "Specify an encryption key", making sure "Override bucket settings for default encryption" and "Server-side encryption with Amazon S3 managed keys (SSE-S3)" were selected:
+
+![image](https://github.com/user-attachments/assets/e6fbe0cd-109d-4538-bf59-dd02530ab15a)
+
+After uploading the file, I went to it's properties and took a screenshot for my third deliverable:
+
+![image](https://github.com/user-attachments/assets/781b38d3-583a-401b-8092-9f46b558fbab)
+
+### Part 04 - Use native AWS KMS SSE  (KMS Master Key) to protect a file in S3 Bucket
+
+For this next part, I went back to uploading another file,
