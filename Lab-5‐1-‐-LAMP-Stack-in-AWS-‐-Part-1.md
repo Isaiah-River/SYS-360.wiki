@@ -3,4 +3,27 @@
 ## Objectives
 ## Completing the lab
 ### Part 01 - Setting up an instance
-To start this lab I prepared a lamp server by booting into the Amazon Learners Lab and starting a new "free-tier" instance using Amazon Linux 2 image. I made sure to select my key and security group before starting the instance. 
+To start this lab I prepared a lamp server by booting into the Amazon Learners Lab and starting a new "free-tier" instance using Amazon Linux 2 image. I made sure to select my key and security group before starting the instance. I opened a console, and navigated to where my security key was, and ran the command `ssh -i "isaiahriver.pem" ec2-user@ec2-98-81-253-67.compute-1.amazonaws.com` to remotely connect to my instance. Once in, I ran the command `sudo yum update -y` to ensure my software packages were up to date.
+
+![image](https://github.com/user-attachments/assets/73259d76-94b1-4b42-9df1-57ecc0dd15eb)
+
+I then prepared my instance for my lamp server with the following commands:
+
+```
+# Install lamp-mariadb10.2-php7.2 and php7.2 Amazon Linux Extras repositories
+sudo amazon-linux-extras install -y lamp-mariadb10.2-php7.2 php7.2
+
+# Install Apache web server, MariaDB, and PHP software packages
+sudo yum install -y httpd mariadb-server
+
+# Start the Apache web server
+sudo systemctl start httpd
+
+# Configure Apache for boot on a system startup
+sudo systemctl enable httpd
+sudo systemctl is-enabled httpd
+```
+
+With these packages installed, and my Apache server up, I went to my security group and enabled inbound HTTP connections. I then connected opened a browser and connected to my address at `http://98.81.253.67/`.
+
+![image](https://github.com/user-attachments/assets/de23651e-4080-4ee3-aa23-369e2162e58a)
