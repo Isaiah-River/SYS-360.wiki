@@ -70,14 +70,18 @@ I saved and exited out of vim, and moved to the next section
 
 ### Part 04 - Installing the PHP graphics drawing library 
 
+For this part I needed to install the PHP graphics drawing library to allow me to modify images in case I needed to adjust my WordPress banner. I did this with the following commands:
+
 ```
 sudo yum install php-gd
 sudo yum list installed | grep PHP
 ```
 ![image](https://github.com/user-attachments/assets/aafef775-be4d-41dc-b900-9a67fe542b4c)
 
-
 ### Part 05 - Fixing file permissions for the Apache web server
+
+For this next part, I needed to ensure that my file permissions were correct for my WordPress install, I did this by running the following commands:
+
 ```
 # Grant file ownership of /var/www and its contents to the apache user
 sudo chown -R apache /var/www
@@ -99,7 +103,7 @@ sudo systemctl restart httpd
 sudo systemctl enable httpd && sudo systemctl enable mariadb
 ```
 
-After this I navigated to my webpage at `http://ec2-98-81-253-67.compute-1.amazonaws.com/`, and ran through the setup for Wordpress. I took a screenshot of my site afterward for my first deliverable, and submitted the URL for my second deliverable:
+After this, I navigated to my webpage at `http://ec2-98-81-253-67.compute-1.amazonaws.com/`, and ran through the setup for Wordpress. I took a screenshot of my site afterward for my first deliverable, and submitted the URL for my second deliverable:
 
 ![image](https://github.com/user-attachments/assets/626ed7d5-6a17-4380-9f8d-977bedf95c16)
 
