@@ -105,6 +105,6 @@ sudo systemctl enable httpd && sudo systemctl enable mariadb
 
 After this, I navigated to my webpage at `http://ec2-98-81-253-67.compute-1.amazonaws.com/`, and ran through the setup for Wordpress. I took a screenshot of my site afterward for my first deliverable, and submitted the URL for my second deliverable:
 
-![image](https://github.com/user-attachments/assets/626ed7d5-6a17-4380-9f8d-977bedf95c16)
+![image](https://github.com/user-attachments/assets/13718938-b372-4cca-8321-a2ff1849c958)
 
  
