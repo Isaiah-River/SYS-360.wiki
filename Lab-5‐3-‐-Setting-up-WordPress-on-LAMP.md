@@ -2,7 +2,9 @@
 ## Overview
 ## Objectives
 ## Completing the lab 
-### Part 01 - Install WordPress
+### Part 01 - Downloading WordPress, and setting up my database
+
+To start this lab, I began by getting the latest WordPress download and connecting to my database. I did this with the following commands:
 
 ```
 # Get the latest version of WordPress
