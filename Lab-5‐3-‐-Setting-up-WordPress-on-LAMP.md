@@ -94,5 +94,13 @@ find /var/www -type f -exec sudo chmod 0664 {} \;
 
 # Restart the Apache web server to pick up the new group and permissions
 sudo systemctl restart httpd
+
+# ensure that the httpd and database services start at every system boot
+sudo systemctl enable httpd && sudo systemctl enable mariadb
 ```
+
+After this I navigated to my webpage at `http://ec2-98-81-253-67.compute-1.amazonaws.com/`, and ran through the setup for Wordpress. I took a screenshot of my site afterward for my first deliverable, and submitted the URL for my second deliverable:
+
+![image](https://github.com/user-attachments/assets/626ed7d5-6a17-4380-9f8d-977bedf95c16)
+
  
