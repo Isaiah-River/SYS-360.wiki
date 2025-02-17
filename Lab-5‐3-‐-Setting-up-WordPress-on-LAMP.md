@@ -72,6 +72,8 @@ I saved and exited out of vim, and moved to the next section
 sudo yum install php-gd
 sudo yum list installed | grep PHP
 ```
+![image](https://github.com/user-attachments/assets/aafef775-be4d-41dc-b900-9a67fe542b4c)
+
 
 ### Part 05 - Fixing file permissions for the Apache web server
 ```
