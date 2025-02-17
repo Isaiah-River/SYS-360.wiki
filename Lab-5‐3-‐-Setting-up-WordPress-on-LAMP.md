@@ -50,10 +50,45 @@ Once in here I adjusted the following lines:
 ```
 # Set the database I will be using
 define('DB_NAME', 'wordpress-db');
-# Set the user I will be using
+# Set the user I will be using 
 define('DB_USER', 'isaiah');
 # Set that user's password
 define('DB_PASSWORD', 'your_strong_password');
 ```
 
-I also made sure to find the Authentication Unique Keys and Salts section and populated the keys and salts with the randomly generated ones from `https://api.wordpress.org/secret-key/1.1/salt/`. I saved and exited out of Nano and moved on install WordPress files from under the Apache document root.
+I also made sure to find the Authentication Unique Keys and Salts section and populated the keys and salts with the randomly generated ones from `https://api.wordpress.org/secret-key/1.1/salt/`. I saved and exited out of Nano and moved on install WordPress files under Apache by running the command `cp -r wordpress/* /var/www/html/`
+
+### Part 03 - Allowing WordPress to use permalinks
+
+For this next part I went to allow WordPress to use Apache .htaccess files. I did this by first editing the httpd.conf file by running the command `sudo vim /etc/httpd/conf/httpd.conf`. Here I adjusted `<Directory "/var/www/html">` section, changing `AllowOverride None` to `AllowOverride All`
+
+![image](https://github.com/user-attachments/assets/9edd3811-4fba-4d06-b913-e4f09d7a55a7)
+
+I saved and exited out of vim, and moved to the next section
+
+### Part 04 - Installing the PHP graphics drawing library 
+
+```
+sudo yum install php-gd
+sudo yum list installed | grep PHP
+```
+
+### Part 05 - Fixing file permissions for the Apache web server
+```
+# Grant file ownership of /var/www and its contents to the apache user
+sudo chown -R apache /var/www
+
+# Grant group ownership of /var/www and its contents to the apache group
+sudo chgrp -R apache /var/www
+
+# Change the directory permissions of /var/www and its subdirectories to add group write permissions and to set the group ID on future subdirectories.
+sudo chmod 2775 /var/www 
+find /var/www -type d -exec sudo chmod 2775 {} \;
+
+# Recursively change the file permissions of /var/www and its subdirectories to add group write permissions
+find /var/www -type f -exec sudo chmod 0664 {} \;
+
+# Restart the Apache web server to pick up the new group and permissions
+sudo systemctl restart httpd
+```
+ 
