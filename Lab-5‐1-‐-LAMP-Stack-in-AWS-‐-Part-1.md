@@ -43,3 +43,11 @@ find /var/www -type f -exec sudo chmod 0664 {} \;
 I then took a screenshot of my up and running Apache webpage for my first deliverable:
 
 ![image](https://github.com/user-attachments/assets/cf0a3401-faeb-428c-9d56-8fdbffff9fdb)
+
+### Part 02 - Testing my LAMP server
+
+For this next part, I began testing my LAMP server. I started by creating a PHP file within my web server by running the command `echo "<?php phpinfo(); ?>" > /var/www/html/phpinfo.php`, and then navigated to `http://ec2-98-81-253-67.compute-1.amazonaws.com/phpinfo.php` from my web browser. I took a screenshot for my second deliverable:
+
+![image](https://github.com/user-attachments/assets/1c7de243-98e3-4fdc-99e2-e75623cbde3d)
+
+I cleaned up my web server by removing my PHP file with the command `rm /var/www/html/phpinfo.php` before moving on to the next lab.
