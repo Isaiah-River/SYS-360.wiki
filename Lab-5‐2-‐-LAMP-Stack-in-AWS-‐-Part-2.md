@@ -2,10 +2,8 @@
 * [Overview](#overview)
 * [Objectives](#objectives)
 * [Completing the lab](#completing-the-lab)
-    * []()
-    * []()
-    * []()
-    * []()
+    * [Part 01 - Secure the database server](#part-01---secure-the-database-server)
+    * [Part 02 - Install phpMyAdmin](#part-02---install-phpmyadmin)
 * [Deliverables](#deliverables)
 
 ## Objectives
