@@ -2,6 +2,10 @@
 * [Overview](#overview)
 * [Objectives](#objectives)
 * [Completing the lab](#completing-the-lab)
+    * []()
+    * []()
+    * []()
+    * []()
 * [Deliverables](#deliverables)
 
 ## Objectives
