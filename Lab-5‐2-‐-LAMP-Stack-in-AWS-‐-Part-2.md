@@ -7,6 +7,8 @@
 * [Deliverables](#deliverables)
 
 ## Objectives
+In this [lab](), 
+
 ## Completing the lab
 ### Part 01 - Secure the database server
 I started this lab by booting up my MariaDB server with the command `sudo systemctl start mariadb`. I then ran the mySQL secure installation with the command `sudo mysql_secure_installation`. Once prompted, I entered the default password for root, and opted to set a new password. I finished the installer selecting yes to the various options. Finally I ran the following commands to ensure MariaDB was enabled at start, and ensured it was running:
