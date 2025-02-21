@@ -2,9 +2,11 @@
 * [Overview](#overview)
 * [Objectives](#objectives)
 * [Completing the lab](#completing-the-lab)
-    * 
-    * 
-    * 
+    * [Part 01 - Creating an instance and connecting to it](#part-01---creating-an-instance-and-connecting-to-it)
+    * [Part 02 - Installing a web server](#part-02---installing-a-web-server)
+    * [Part 03 - Creating a new user and allowing SSH into that account](#part-03---creating-a-new-user-and-allowing-ssh-into-that-account)
+* [Deliverables](#deliverables)
+
 ## Overview
 ## Objectives
 ## Completing the lab
