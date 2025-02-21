@@ -10,6 +10,8 @@
 * [Deliverables](#deliverables)
 
 ## Overview
+In this [lab](), 
+
 ## Objectives
 ## Completing the lab 
 ### Part 01 - Downloading WordPress, and setting up my database
