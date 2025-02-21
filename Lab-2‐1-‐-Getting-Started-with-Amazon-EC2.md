@@ -2,7 +2,11 @@
 * [Overview](#overview)
 * [Objectives](#objectives)
 * [Completing the lab](#completing-the-lab)
+    * [Part 01 - Creating an instance](#part-01---creating-an-instance)
+    * [Part 02 - Connecting to my instance](#part-02---connecting-to-my-instance)
+    * [Part 03 - Cleaning up my instance](#part-03---cleaning-up-my-instance)
 * [Deliverables](#deliverables)
+
 ## Overview
 ## Objectives
 ## Completing the lab
