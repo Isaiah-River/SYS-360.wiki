@@ -6,9 +6,7 @@
     * [Part 02 - Creating a security group](#part-02---creating-a-security-group)
 * [Deliverables](#deliverables)
 ## Overview
-In this [lab](), 
-
-![image](https://github.com/user-attachments/assets/bd026589-dd3c-4a89-a19d-0b9689d93555)
+In this [lab](https://github.com/user-attachments/assets/bd026589-dd3c-4a89-a19d-0b9689d93555), 
 
 ## Objectives
 ## Completing the lab
