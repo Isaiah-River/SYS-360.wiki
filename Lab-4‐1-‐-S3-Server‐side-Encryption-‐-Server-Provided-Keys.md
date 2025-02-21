@@ -8,6 +8,7 @@
     * [Part 04 - Use native AWS KMS SSE (KMS Master Key) to protect a file in S3 Bucket](#part-04---use-native-aws-kms-sse--kms-master-key-to-protect-a-file-in-s3-bucket)
 * [Deliverables](#deliverables)
 ## Overview
+In this [lab](), 
 ## Objectives
 ## Completing the lab
 ### Part 01 - Create an S3 Bucket
