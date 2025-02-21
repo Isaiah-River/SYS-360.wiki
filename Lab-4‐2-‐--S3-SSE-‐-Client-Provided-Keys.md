@@ -8,6 +8,7 @@
     * [Part 04 - Downloading files from the S3 bucket](#part-04---downloading-files-from-the-s3-bucket)
 * [Deliverables](#deliverables)
 ## Overview
+In this [lab](), 
 ## Objectives
 ## Completing the lab
 ### Part 01 - Setting AWS CLI access
