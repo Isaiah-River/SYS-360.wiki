@@ -2,7 +2,10 @@
 * [Overview](#overview)
 * [Objectives](#objectives)
 * [Completing the lab](#completing-the-lab)
-    * Part 01 -
+    * [Part 01 - Create an S3 Bucket](#part-01---create-an-s3-bucket)
+    * [Part 02 - Create a Customer Managed Key in KMS](#part-02---create-a-customer-managed-key-in-kms)
+    * [Part 03 - Use native S3 SSE (S3 Master Key) to protect a file in S3 Bucket](#part-03---use-native-s3-sse--s3-master-key-to-protect-a-file-in-s3-bucket)
+    * [Part 04 - Use native AWS KMS SSE (KMS Master Key) to protect a file in S3 Bucket](#part-04---use-native-aws-kms-sse--kms-master-key-to-protect-a-file-in-s3-bucket)
 * [Deliverables](#deliverables)
 ## Overview
 ## Objectives
