@@ -2,7 +2,10 @@
 * [Overview](#overview)
 * [Objectives](#objectives)
 * [Completing the lab](#completing-the-lab)
-    * Part 01 -
+    * [Part 01 - Setting AWS CLI access](#part-01---setting-aws-cli-access)
+    * [Part 02 - Verifying OpenSSL, and generating a key](#part-02---verifying-openssl-and-generating-a-key)
+    * [Part 03 - Copy a file from your computer to S3 bucket using Server-Side Encryption (SSE) with a Client key](#part-03---copy-a-file-from-your-computer-to-s3-bucket-using-server-side-encryption-sse-with-a-client-key)
+    * [Part 04 - Downloading files from the S3 bucket](#part-04---downloading-files-from-the-s3-bucket)
 * [Deliverables](#deliverables)
 ## Overview
 ## Objectives
