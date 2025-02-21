@@ -2,6 +2,8 @@
 * [Overview](#overview)
 * [Objectives](#objectives)
 * [Completing the lab](#completing-the-lab)
+    * [Part 01 - Setting up an instance](#part-01---setting-up-an-instance)
+    * [Part 02 - Testing my LAMP server](#part-02---testing-my-lamp-server)
 * [Deliverables](#deliverables)
 
 ## Overview
