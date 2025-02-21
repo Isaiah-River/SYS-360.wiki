@@ -4,7 +4,7 @@
 * [Completing the lab](#completing-the-lab)
     * [Part 01 - Familiarizing myself with user groups](#part-01---familiarizing-myself-with-user-groups)
     * [Part 02 - Adding users to groups](#part-02---adding-users-to-groups)
-    * [Part 03 - Testing user permissions(#part-03---testing-user-permissions)
+    * [Part 03 - Testing user permissions](#part-03---testing-user-permissions)
 * [Deliverables](#deliverables)
 
 ## Overview
