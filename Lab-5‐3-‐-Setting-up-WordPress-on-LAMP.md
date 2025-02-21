@@ -2,6 +2,11 @@
 * [Overview](#overview)
 * [Objectives](#objectives)
 * [Completing the lab](#completing-the-lab)
+    * [Part 01 - Downloading WordPress, and setting up my database](#part-01---downloading-wordpress-and-setting-up-my-database)
+    * [Part 02 - Creating and editing the wp-config.php file](#part-02---creating-and-editing-the-wp-configphp-file)
+    * [Part 03 - Allowing WordPress to use permalinks](#part-03---allowing-wordpress-to-use-permalinks)
+    * [Part 04 - Installing the PHP graphics drawing library](#part-04---installing-the-php-graphics-drawing-library)
+    * [Part 05 - Fixing file permissions for the Apache web server](#part-05---fixing-file-permissions-for-the-apache-web-server)
 * [Deliverables](#deliverables)
 
 ## Overview
