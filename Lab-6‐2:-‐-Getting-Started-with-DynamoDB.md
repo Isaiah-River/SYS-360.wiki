@@ -52,7 +52,4 @@ For this part, I just followed the validation error to CloudWatch, where I took 
 
 ![image](https://github.com/user-attachments/assets/80c2fa2a-d54e-4a96-a7fb-d7bd59d3ab18)
 
-### Part 06 - Cleaning up
-With the lab complete, I returned and deleted my resources.
-
 ## Deliverables
