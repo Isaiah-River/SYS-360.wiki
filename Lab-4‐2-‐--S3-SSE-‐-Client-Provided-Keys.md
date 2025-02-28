@@ -8,7 +8,8 @@
     * [Part 04 - Downloading files from the S3 bucket](#part-04---downloading-files-from-the-s3-bucket)
 * [Deliverables](#deliverables)
 ## Overview
-In this [lab](), 
+In this [lab](https://github.com/user-attachments/assets/e8441ec3-dd73-479c-9ce1-19a950ba46b1), I continue building off of Lab 4-1, this time creating a key via CLI, and encrypting a file within my S3 bucket.
+
 ## Objectives
 ## Completing the lab
 ### Part 01 - Setting AWS CLI access
