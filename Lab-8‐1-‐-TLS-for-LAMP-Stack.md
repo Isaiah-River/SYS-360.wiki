@@ -77,4 +77,6 @@ yum list installed | grep openssl
 
 ![{F49E191F-F09C-4DC5-BFB4-28488D4ED869}](https://github.com/user-attachments/assets/d4b1ee97-1e53-4c20-b618-d9ddcc4f9d52)
 
-I then made use of Mozilla SSL Configuration Generator, inputting the version information, to generate a SSL cipher suite directive for my configuration file. I copied the SSLCipherSuite section, and went back to my configuration and pasted it in. I then scrolled up, and ensured to uncomment `#SSLHonorCipherOrder on`. I saved and quit, and restarted Apache.
+I then made use of Mozilla SSL Configuration Generator, inputting the version information, to generate a SSL cipher suite directive for my configuration file. I copied the SSLCipherSuite section, and went back to my configuration and pasted it in. I then scrolled up, and ensured to uncomment `#SSLHonorCipherOrder on`. I saved and quit, and restarted Apache. I ran my Qualys SSL Lab test again, this time with a much better grade.
+
+![image](https://github.com/user-attachments/assets/5e4f4785-1b6c-4beb-954b-c871264d7801)
