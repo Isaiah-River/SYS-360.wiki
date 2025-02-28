@@ -5,7 +5,7 @@
 * [Deliverables](#deliverables)
 
 ## Overview
-In this [lab](), 
+In this [lab](), I completed Lab 5 on the AWS academy. This involved setting up a Database through DynamoDB, and configuring various aspects for it.
 
 ## Objectives
 ## Completing the lab
