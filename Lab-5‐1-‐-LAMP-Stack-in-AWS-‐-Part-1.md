@@ -7,7 +7,7 @@
 * [Deliverables](#deliverables)
 
 ## Overview
-In this [lab](), 
+In this [lab](https://github.com/user-attachments/assets/4762f0f9-5d80-46bf-b020-e823585656b0), I set up a basic LAMP stack, and ran a quick test to show myPHP working correctly. 
 
 ## Objectives
 ## Completing the lab
