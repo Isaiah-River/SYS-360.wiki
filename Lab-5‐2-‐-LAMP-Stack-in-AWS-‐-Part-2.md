@@ -10,7 +10,6 @@
 In this [lab](https://github.com/user-attachments/assets/bf5eaeb6-010c-4ec2-a043-ff95bca1e738), in this lab I continued building up my LAMP stack, this time setting up MariaDB, and installing myPHPAdmin.
 
 ## Objectives
-In this [lab](), 
 
 ## Completing the lab
 ### Part 01 - Secure the database server
