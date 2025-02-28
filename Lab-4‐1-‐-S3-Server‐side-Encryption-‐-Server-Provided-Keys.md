@@ -8,8 +8,10 @@
     * [Part 04 - Use native AWS KMS SSE (KMS Master Key) to protect a file in S3 Bucket](#part-04---use-native-aws-kms-sse--kms-master-key-to-protect-a-file-in-s3-bucket)
 * [Deliverables](#deliverables)
 ## Overview
-In this [lab](), 
+In this [lab](https://github.com/user-attachments/assets/d46779ed-5b00-43b3-9a3b-53c8b1032f84), I created an S3 bucket, and experimented with various ways of encrypting the data that is stored within that bucket.
+
 ## Objectives
+
 ## Completing the lab
 ### Part 01 - Create an S3 Bucket
 To start this lab, I first launched the AWS console and navigated to "Services" and then to "S3". Here I created a new bucket and named it "isaiah-s3-encrypt". I then ensured I was using S3 Server Side Encryption as the default encryption. After creating the bucket, I uploaded a file to it, and took a screenshot for my first deliverable:
