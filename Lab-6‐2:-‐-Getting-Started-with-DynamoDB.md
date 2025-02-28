@@ -5,7 +5,7 @@
 * [Deliverables](#deliverables)
 
 ## Overview
-In this [lab](), 
+In this [lab](https://github.com/user-attachments/assets/8aa57a22-c9e6-4d2b-8f7e-59e2df46d58c), I configured a DynamoDB database, gaining some experience creating and uploading databases, uploading items to that database, creating indexes, and filtering by them. 
 
 ## Objectives
 ## Completing the lab
