@@ -48,4 +48,5 @@ sudo certbot
 
 I ran through the wizard, and once finished, I was able to navigate to my webpage without any warnings. I took a screenshot for my deliverable:
 
-![{02D11E35-7F3A-4C34-A498-941F49B0DD80}](https://github.com/user-attachments/assets/40b47aae-49c7-490b-a4cd-c85a1c823616)
+![{861B2F42-BAA3-4670-9E4E-3C3B1A8D458F}](https://github.com/user-attachments/assets/2be21407-2d5d-4419-8eb8-3acc6e545982)
+
