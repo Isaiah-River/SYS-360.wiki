@@ -64,3 +64,6 @@ Next up I navigated to (Qualys SSL Lab)[https://www.ssllabs.com/ssltest/], and r
 
 ![{14C3F27D-B4A1-4BE1-9119-C43BA62539E7}](https://github.com/user-attachments/assets/859109b8-333a-4e71-b987-d63529caa175)
 
+I went to harden my server by first editing my SSL config file by running the command `sudo vi /etc/httpd/conf.d/ssl.conf`, and commenting out the line `#SSLProtocol all -SSLv3`, and adding `SSLProtocol -SSLv2 -SSLv3 -TLSv1 -TLSv1.1 +TLSv1.2`.
+
+![{4B4DF640-31AA-4E17-B6A0-69588DF02D06}](https://github.com/user-attachments/assets/9f6f319b-0b3f-441d-8990-fed6c58fef8f)
