@@ -1,4 +1,11 @@
 # Navigation
+* [Overview](#overview)
+* [Objectives](#objectives)
+* [Completing the lab](#completing-the-lab)
+    * [Part 01 - Enable TLS on server](#part-01---enable-tls-on-server)
+    * [Part 02 - Testing and hardening my server](#part-02---testing-and-hardening-my-server)
+* [Deliverables](#deliverables)
+
 ## Overview
 ## Objectives
 ## Completing the lab
