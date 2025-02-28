@@ -10,8 +10,7 @@
 * [Deliverables](#deliverables)
 
 ## Overview
-In this [lab](https://github.com/user-attachments/assets/78eacb8c-59d9-4c9b-bf9a-2888ed4ef082), I installed and configured WordPress on my LAMP stack, installed the PHP graphics drawing library.
-
+In this [lab](https://github.com/user-attachments/assets/78eacb8c-59d9-4c9b-bf9a-2888ed4ef082), I installed and configured WordPress on my LAMP stack, installed the PHP graphics drawing library, and did some further configuration on my web server.
 
 ## Objectives
 ## Completing the lab 
