@@ -3,10 +3,8 @@
 * [Overview](#overview)
 * [Objectives](#objectives)
 * [Completing the lab](#completing-the-lab)
-    * []()
-    * []()
-    * []()
-    * []()
+    * [Part 01 - Setting up a subdomain](#part-01---setting-up-a-subdomain)
+    * [Part 02 - Use Certbot to acquire a certificate for your server](#part-02---use-certbot-to-acquire-a-certificate-for-your-server)
 * [Deliverables](#deliverables)
 
 ## Overview
